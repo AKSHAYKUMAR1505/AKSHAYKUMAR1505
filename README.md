@@ -1,18 +1,18 @@
-# 💫 About Me:
-I am a  AI - DS Student at AMRITA SCHOOL OF ENGINEERING,Bangalore<br> I would to like collaborate on learning new skills related to coding. 
+# C. Akshay Kumar
 
+**AI & Data Science undergraduate · Applied ML, speech and computer vision**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akshay_kumar_c15) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akshaykumar-chilamakuru-089915321/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshaykumarchilamakuru@gmail.com) 
+I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Science and Applications at IIT Madras. I build Python prototypes that turn raw audio and video into outputs people can review and use. I’m looking for AI/ML, data science and Python internships in India.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AKSHAYKUMAR1505&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AKSHAYKUMAR1505&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AKSHAYKUMAR1505&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected projects
 
----
-[![](https://visitcount.itsvg.in/api?id=AKSHAYKUMAR1505&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What I built |
+| --- | --- |
+| **VaaniBridge · Offline Hinglish Speech Intelligence** | A local prototype that turns Hindi-English conversations into English transcripts with speaker labels and timestamps. It combines speech detection, diarization, transcription and translation, with a Streamlit interface for reviewing and downloading results. |
+| **Vehicle Detection and Multi-Object Tracking** | A computer-vision pipeline that combines YOLO and DETR experiments with DeepSORT tracking. It processed 2,427 video frames and produced annotated outputs with persistent vehicle IDs. |
+| **Waste Classification using Deep Learning** | A computer-vision project exploring image classification for waste sorting. |
+| **ResQCorridor · Emergency Green Corridor** | A team hackathon prototype connecting dispatcher, ambulance and police workflows to coordinate emergency corridors. |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Tools:** Python, SQL, Java, C, PyTorch, scikit-learn, OpenCV, Streamlit and Git.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/akshaykumar-chilamakuru-089915321)
