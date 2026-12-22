@@ -1,8 +1,10 @@
 # C. Akshay Kumar
 
-**AI & Data Science undergraduate · Applied ML, speech and computer vision**
+**AI & Data Science undergraduate · Software engineering and applied ML**
 
-I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Science and Applications at IIT Madras. I build Python prototypes that turn raw audio and video into outputs people can review and use. I’m looking for AI/ML, data science and Python internships in India.
+[**Professional portfolio**](https://akshaykumar1505.github.io/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/akshaykumar-chilamakuru-089915321)
+
+I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Science and Applications at IIT Madras. I build Python prototypes that turn raw audio and video into outputs people can review and use. I’m looking for software engineering, AI/ML, data science and Python internships in India.
 
 ## Selected projects
 
@@ -15,4 +17,4 @@ I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Sci
 
 **Tools:** Python, SQL, Java, C, PyTorch, scikit-learn, OpenCV, Streamlit and Git.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/akshaykumar-chilamakuru-089915321)
+Explore the [technical case studies and role-specific resumes](https://akshaykumar1505.github.io/) on my portfolio.
