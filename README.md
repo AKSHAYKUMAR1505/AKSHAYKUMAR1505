@@ -6,6 +6,12 @@
 
 I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Science and Applications at IIT Madras. I build Python prototypes that turn raw audio and video into outputs people can review and use. I’m looking for software engineering, AI/ML, data science and Python internships in India.
 
+## 🎉 Open-source milestone · December 25, 2026
+
+My first upstream open-source pull request is merged! [Free Model Aggregator PR #99](https://github.com/AryanPatelx/free-model-aggregator/pull/99) fixes multiline Server-Sent Events (SSE) parsing across three API streaming converters. The AI-assisted contribution includes regression tests and preserves upstream error handling; the maintainer verified the build and all **177 tests passing**.
+
+Grateful for the maintainer’s feedback and welcome. Excited to keep learning, solving real problems and contributing to open source.
+
 ## Selected projects
 
 | Project | What I built |
