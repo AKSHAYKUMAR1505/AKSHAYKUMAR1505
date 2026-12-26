@@ -6,15 +6,15 @@
 
 I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Science and Applications at IIT Madras. I build Python prototypes that turn raw audio and video into outputs people can review and use. I’m looking for software engineering, AI/ML, data science and Python internships in India.
 
-## 🎉 Open-source milestones · December 25, 2026
+## 🎉 Open-source milestones · December 25–26, 2026
 
 **Three upstream pull requests merged across two projects.** These AI-assisted contributions were reviewed and include regression coverage.
 
 - [Free Model Aggregator PR #99](https://github.com/AryanPatelx/free-model-aggregator/pull/99) — fixed multiline Server-Sent Events (SSE) parsing across three API streaming converters while preserving upstream error handling. The maintainer verified the build and all **177 tests passing**.
 - [Free Model Aggregator PR #105](https://github.com/AryanPatelx/free-model-aggregator/pull/105) — fixed non-streaming Gemini response conversion to preserve all response candidates, their finish reasons, indexes and individual tool calls. All **180 local tests passed**; upstream Test CI succeeded.
-- [Armillary PR #61](https://github.com/draarivpatel-ui/armillary/pull/61) — fixed saved tool results retaining inline base64 image and PDF payloads while preserving text, metadata, references and error flags. The maintainer extended coverage to nested media and merged the change. Local Rust adapter suite: **274 passed**, with one independently reproduced pre-existing upstream Linux failure.
+- [Armillary PR #61](https://github.com/draarivpatel-ui/armillary/pull/61) — fixed saved tool results retaining inline base64 image and PDF payloads while preserving text, metadata, references and error flags. The maintainer extended coverage to nested media and merged the change. Local Rust adapter suite: **274 passed**, with one independently reproduced pre-existing upstream Linux failure. The fix shipped in [Armillary v0.1.5](https://github.com/draarivpatel-ui/armillary/releases/tag/v0.1.5) on December 26, 2026, with a contributor credit in the official release notes.
 
-**Submitted, not yet merged:** [Roboflow Supervision #3397](https://github.com/roboflow/supervision/pull/3397), [sphinx-click #168](https://github.com/click-contrib/sphinx-click/pull/168) and [sphinx-click #170](https://github.com/click-contrib/sphinx-click/pull/170).
+**Submitted, not yet merged:** [Roboflow Supervision #3397](https://github.com/roboflow/supervision/pull/3397), [sphinx-click #168](https://github.com/click-contrib/sphinx-click/pull/168), [sphinx-click #170](https://github.com/click-contrib/sphinx-click/pull/170), and [Armillary #63](https://github.com/draarivpatel-ui/armillary/pull/63).
 
 **Issue collaboration:** [scikit-learn #9008](https://github.com/scikit-learn/scikit-learn/issues/9008) — shared reproducible benchmarks on FeatureUnion branch caching; native implementation is still under discussion.
 
