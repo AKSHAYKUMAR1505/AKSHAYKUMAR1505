@@ -8,7 +8,7 @@ I study AI & Data Science at Amrita Vishwa Vidyapeetham, Bengaluru, and Data Sci
 
 ## 🎉 Open-source milestones · December 25–26, 2026
 
-**Four of eight upstream pull requests merged across two projects.** These AI-assisted contributions were reviewed and include regression coverage.
+**Four of eight upstream pull requests merged across two projects.** AI tools were used during development and testing. These contributions were reviewed and include regression coverage.
 
 - [Free Model Aggregator PR #99](https://github.com/AryanPatelx/free-model-aggregator/pull/99) — fixed multiline Server-Sent Events (SSE) parsing across three API streaming converters while preserving upstream error handling. The maintainer verified the build and all **177 tests passing**.
 - [Free Model Aggregator PR #105](https://github.com/AryanPatelx/free-model-aggregator/pull/105) — fixed non-streaming Gemini response conversion to preserve all response candidates, their finish reasons, indexes and individual tool calls. All **180 local tests passed**; upstream Test CI succeeded.
