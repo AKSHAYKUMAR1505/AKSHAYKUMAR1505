@@ -8,7 +8,7 @@ I'm pursuing B.Tech in AI & Data Science at Amrita Vishwa Vidyapeetham, Bengalur
 
 ## Open-source contributions
 
-**5 upstream PRs merged across 2 projects · 2 official release credits.** AI tools were used during development and testing. The changes were reviewed by maintainers and include regression coverage.
+**5 upstream PRs merged across 2 projects · 3 official release credits.** AI tools were used during development and testing. The changes were reviewed by maintainers and include regression coverage.
 
 | Contribution | Technical impact | Verification |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ I'm pursuing B.Tech in AI & Data Science at Amrita Vishwa Vidyapeetham, Bengalur
 | [Free Model Aggregator #105](https://github.com/AryanPatelx/free-model-aggregator/pull/105) | Preserved multiple Gemini response candidates, indexes, finish reasons and individual tool calls. | 180 local tests passed; upstream CI succeeded. |
 | [Armillary #61](https://github.com/draarivpatel-ui/armillary/pull/61) | Kept image/PDF tool results reference-only while preserving text and metadata. Maintainer extended nested-media coverage. | 274 local Rust adapter tests passed; one pre-existing Linux failure reproduced upstream. Shipped in [v0.1.5](https://github.com/draarivpatel-ui/armillary/releases/tag/v0.1.5). |
 | [Armillary #63](https://github.com/draarivpatel-ui/armillary/pull/63) | Collaborated with the maintainer to recover messages still held by another live source after file shortening. Contributed the initial fix and regression tests; maintainer revised the final design. | Five checks passed. Credited in [v0.1.6](https://github.com/draarivpatel-ui/armillary/releases/tag/v0.1.6); a separate rewrite case remains open. |
-| [Free Model Aggregator #121](https://github.com/AryanPatelx/free-model-aggregator/pull/121) | Added bounded half-open provider/model circuit-breaker recovery with single-probe reservations, preserving streaming hedging and legacy state compatibility. | 224 local tests passed; upstream CI succeeded. |
+| [Free Model Aggregator #121](https://github.com/AryanPatelx/free-model-aggregator/pull/121) | Added bounded half-open provider/model circuit-breaker recovery with single-probe reservations, preserving streaming hedging and legacy state compatibility. | 224 local tests passed; upstream CI succeeded. Credited in [v0.5.0](https://github.com/AryanPatelx/free-model-aggregator/releases/tag/v0.5.0). |
 
 **Under review:** [Supervision #3397](https://github.com/roboflow/supervision/pull/3397), [sphinx-click #168](https://github.com/click-contrib/sphinx-click/pull/168), [sphinx-click #170](https://github.com/click-contrib/sphinx-click/pull/170).
 
